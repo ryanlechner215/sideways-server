@@ -1,0 +1,223 @@
+[18:29:06] [main/INFO]: Loading Minecraft 1.18.1 with Fabric Loader 0.18.1
+[18:29:06] [main/INFO]: Loading 42 mods:
+	- cloth-config 6.5.133
+	   \-- cloth-basic-math 0.6.1
+	- fabric 0.46.6+1.18
+	   |-- fabric-api-base 0.4.2+d7c144a865
+	   |-- fabric-api-lookup-api-v1 1.5.3+d7c144a865
+	   |-- fabric-biome-api-v1 6.0.2+d7c144a865
+	   |-- fabric-blockrenderlayer-v1 1.1.10+3ac43d9565
+	   |-- fabric-command-api-v1 1.1.7+d7c144a865
+	   |-- fabric-commands-v0 0.2.6+b4f4f6cd65
+	   |-- fabric-containers-v0 0.1.19+d7c144a865
+	   |-- fabric-content-registries-v0 0.4.9+d7c144a865
+	   |-- fabric-crash-report-info-v1 0.1.9+3ac43d9565
+	   |-- fabric-dimensions-v1 2.1.10+a1d9bbf565
+	   |-- fabric-entity-events-v1 1.4.6+d7c144a865
+	   |-- fabric-events-interaction-v0 0.4.17+d7c144a865
+	   |-- fabric-events-lifecycle-v0 0.2.9+d7c144a865
+	   |-- fabric-game-rule-api-v1 1.0.11+d7c144a865
+	   |-- fabric-item-api-v1 1.3.1+691a79b565
+	   |-- fabric-item-groups-v0 0.3.7+3ac43d9565
+	   |-- fabric-key-binding-api-v1 1.0.9+d7c144a865
+	   |-- fabric-keybindings-v0 0.2.7+b4f4f6cd65
+	   |-- fabric-lifecycle-events-v1 1.4.13+713c266865
+	   |-- fabric-loot-tables-v1 1.0.9+d7c144a865
+	   |-- fabric-mining-level-api-v1 1.0.7+d7c144a865
+	   |-- fabric-mining-levels-v0 0.1.12+b4f4f6cd65
+	   |-- fabric-models-v0 0.3.4+d7c144a865
+	   |-- fabric-networking-api-v1 1.0.19+d7c144a865
+	   |-- fabric-networking-v0 0.3.6+b4f4f6cd65
+	   |-- fabric-object-builder-api-v1 1.11.5+737332ce65
+	   |-- fabric-object-builders-v0 0.7.13+d7c144a865
+	   |-- fabric-particles-v1 0.2.10+526dc1ac65
+	   |-- fabric-registry-sync-v0 0.9.2+ad01bfbd65
+	   |-- fabric-renderer-api-v1 0.4.11+b0b66fc365
+	   |-- fabric-renderer-indigo 0.4.15+6825030165
+	   |-- fabric-renderer-registries-v1 3.2.10+b4f4f6cd65
+	   |-- fabric-rendering-data-attachment-v1 0.3.5+d7c144a865
+	   |-- fabric-rendering-fluids-v1 0.1.19+3ac43d9565
+	   |-- fabric-rendering-v0 1.1.12+b4f4f6cd65
+	   |-- fabric-rendering-v1 1.10.6+713c266865
+	   |-- fabric-resource-conditions-api-v1 1.0.2+d7c144a865
+	   |-- fabric-resource-loader-v0 0.4.15+8906aafd65
+	   |-- fabric-screen-api-v1 1.0.8+d7c144a865
+	   |-- fabric-screen-handler-api-v1 1.1.12+d7c144a865
+	   |-- fabric-structure-api-v1 2.1.3+d7c144a865
+	   |-- fabric-tag-extensions-v0 1.2.9+d7c144a865
+	   |-- fabric-textures-v0 1.0.10+3ac43d9565
+	   |-- fabric-tool-attribute-api-v1 1.3.9+fb3b57b465
+	   \-- fabric-transfer-api-v1 1.5.10+c329913d65
+	- fabricloader 0.18.1
+	   \-- mixinextras 0.5.0
+	- gravitychanger 0.3.0
+	- java 17
+	- minecraft 1.18.1
+[18:29:06] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/Ryan/minecraft/sideways-server/libraries/net/fabricmc/sponge-mixin/0.16.5+mixin.0.8.7/sponge-mixin-0.16.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[18:29:06] [main/INFO]: Compatibility level set to JAVA_16
+[18:29:06] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[18:29:13] [main/WARN]: @Inject(@At("INVOKE")) Shift.BY=3 on fabric-lifecycle-events-v1.mixins.json:server.WorldChunkMixin from mod fabric-lifecycle-events-v1::handler$zcb000$fabric-lifecycle-events-v1$onLoadBlockEntity exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
+[18:29:18] [main/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[18:29:22] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[18:29:22] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[18:29:22] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[18:29:22] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[18:29:22] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[18:29:22] [main/INFO]: Reloading ResourceManager: Default, Fabric Mods (Fabric Tool Attribute API (v1))
+[18:29:23] [Worker-Main-22/INFO]: Loaded 7 recipes
+[18:29:24] [Worker-Main-22/INFO]: Loaded 1141 advancements
+[18:29:28] [main/INFO]: Applied 0 biome modifications to 0 of 61 new biomes in 22.57 ms
+[18:29:28] [Server thread/INFO]: Starting minecraft server version 1.18.1
+[18:29:28] [Server thread/INFO]: Loading properties
+[18:29:28] [Server thread/INFO]: Default game type: SURVIVAL
+[18:29:28] [Server thread/INFO]: Generating keypair
+[18:29:28] [Server thread/INFO]: Starting Minecraft server on *:25565
+[18:29:28] [Server thread/INFO]: Using default channel type
+[18:29:28] [Server thread/INFO]: Preparing level "world"
+[18:29:29] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[18:29:29] [Worker-Main-35/INFO]: Preparing spawn area: 0%
+[18:29:36] [Worker-Main-37/INFO]: Preparing spawn area: 0%
+[18:29:36] [Worker-Main-37/INFO]: Preparing spawn area: 0%
+[18:29:36] [Worker-Main-26/INFO]: Preparing spawn area: 0%
+[18:29:36] [Worker-Main-37/INFO]: Preparing spawn area: 0%
+[18:29:36] [Worker-Main-20/INFO]: Preparing spawn area: 0%
+[18:29:36] [Worker-Main-26/INFO]: Preparing spawn area: 0%
+[18:29:36] [Worker-Main-26/INFO]: Preparing spawn area: 0%
+[18:29:36] [Worker-Main-37/INFO]: Preparing spawn area: 0%
+[18:29:36] [Worker-Main-37/INFO]: Preparing spawn area: 0%
+[18:29:36] [Worker-Main-20/INFO]: Preparing spawn area: 0%
+[18:29:36] [Worker-Main-37/INFO]: Preparing spawn area: 0%
+[18:29:36] [Worker-Main-37/INFO]: Preparing spawn area: 0%
+[18:29:36] [Worker-Main-20/INFO]: Preparing spawn area: 0%
+[18:29:36] [Worker-Main-20/INFO]: Preparing spawn area: 0%
+[18:29:36] [Worker-Main-26/INFO]: Preparing spawn area: 0%
+[18:29:37] [Worker-Main-29/INFO]: Preparing spawn area: 0%
+[18:29:37] [Worker-Main-28/INFO]: Preparing spawn area: 0%
+[18:29:38] [Worker-Main-32/INFO]: Preparing spawn area: 9%
+[18:29:38] [Worker-Main-21/INFO]: Preparing spawn area: 34%
+[18:29:39] [Worker-Main-31/INFO]: Preparing spawn area: 59%
+[18:29:39] [Worker-Main-25/INFO]: Preparing spawn area: 68%
+[18:29:40] [Worker-Main-28/INFO]: Preparing spawn area: 70%
+[18:29:40] [Worker-Main-35/INFO]: Preparing spawn area: 70%
+[18:29:41] [Worker-Main-28/INFO]: Preparing spawn area: 70%
+[18:29:41] [Worker-Main-28/INFO]: Preparing spawn area: 75%
+[18:29:42] [Worker-Main-28/INFO]: Preparing spawn area: 83%
+[18:29:42] [Worker-Main-32/INFO]: Preparing spawn area: 83%
+[18:29:43] [Worker-Main-22/INFO]: Preparing spawn area: 85%
+[18:29:43] [Worker-Main-34/INFO]: Preparing spawn area: 86%
+[18:29:44] [Worker-Main-22/INFO]: Preparing spawn area: 89%
+[18:29:44] [Worker-Main-21/INFO]: Preparing spawn area: 94%
+[18:29:45] [Server thread/INFO]: Time elapsed: 15989 ms
+[18:29:45] [Server thread/INFO]: Done (16.120s)! For help, type "help"
+[18:37:51] [Server thread/INFO]: /advancement (grant|revoke)
+[18:37:51] [Server thread/INFO]: /attribute <target> <attribute> (get|base|modifier)
+[18:37:51] [Server thread/INFO]: /execute (run|if|unless|as|at|store|positioned|rotated|facing|align|anchored|in)
+[18:37:51] [Server thread/INFO]: /bossbar (add|remove|list|set|get)
+[18:37:51] [Server thread/INFO]: /clear [<targets>]
+[18:37:51] [Server thread/INFO]: /clone <begin> <end> <destination> [replace|masked|filtered]
+[18:37:51] [Server thread/INFO]: /data (merge|get|remove|modify)
+[18:37:51] [Server thread/INFO]: /datapack (enable|disable|list)
+[18:37:51] [Server thread/INFO]: /debug (start|stop|function)
+[18:37:51] [Server thread/INFO]: /defaultgamemode (survival|creative|adventure|spectator)
+[18:37:51] [Server thread/INFO]: /difficulty [peaceful|easy|normal|hard]
+[18:37:51] [Server thread/INFO]: /effect (clear|give)
+[18:37:51] [Server thread/INFO]: /me <action>
+[18:37:51] [Server thread/INFO]: /enchant <targets> <enchantment> [<level>]
+[18:37:51] [Server thread/INFO]: /experience (add|set|query)
+[18:37:51] [Server thread/INFO]: /xp -> experience
+[18:37:51] [Server thread/INFO]: /fill <from> <to> <block> [replace|keep|outline|hollow|destroy]
+[18:37:51] [Server thread/INFO]: /forceload (add|remove|query)
+[18:37:51] [Server thread/INFO]: /function <name>
+[18:37:51] [Server thread/INFO]: /gamemode (survival|creative|adventure|spectator)
+[18:37:51] [Server thread/INFO]: /gamerule (announceAdvancements|commandBlockOutput|disableElytraMovementCheck|disableRaids|doDaylightCycle|doEntityDrops|doFireTick|doImmediateRespawn|doInsomnia|doLimitedCrafting|doMobLoot|doMobSpawning|doPatrolSpawning|doTileDrops|doTraderSpawning|doWeatherCycle|drowningDamage|fallDamage|fireDamage|forgiveDeadPlayers|freezeDamage|keepInventory|logAdminCommands|maxCommandChainLength|maxEntityCramming|mobGriefing|naturalRegeneration|playersSleepingPercentage|randomTickSpeed|reducedDebugInfo|sendCommandFeedback|showDeathMessages|spawnRadius|spectatorsGenerateChunks|universalAnger)
+[18:37:51] [Server thread/INFO]: /give <targets> <item> [<count>]
+[18:37:51] [Server thread/INFO]: /help [<command>]
+[18:37:51] [Server thread/INFO]: /item (replace|modify)
+[18:37:51] [Server thread/INFO]: /kick <targets> [<reason>]
+[18:37:51] [Server thread/INFO]: /kill [<targets>]
+[18:37:51] [Server thread/INFO]: /list [uuids]
+[18:37:51] [Server thread/INFO]: /locate (pillager_outpost|mineshaft|mansion|jungle_pyramid|desert_pyramid|igloo|ruined_portal|shipwreck|swamp_hut|stronghold|monument|ocean_ruin|fortress|endcity|buried_treasure|village|nether_fossil|bastion_remnant)
+[18:37:51] [Server thread/INFO]: /locatebiome <biome>
+[18:37:51] [Server thread/INFO]: /loot (replace|insert|give|spawn)
+[18:37:51] [Server thread/INFO]: /msg <targets> <message>
+[18:37:51] [Server thread/INFO]: /tell -> msg
+[18:37:51] [Server thread/INFO]: /w -> msg
+[18:37:51] [Server thread/INFO]: /particle <name> [<pos>]
+[18:37:51] [Server thread/INFO]: /playsound <sound> (master|music|record|weather|block|hostile|neutral|player|ambient|voice)
+[18:37:51] [Server thread/INFO]: /reload
+[18:37:51] [Server thread/INFO]: /recipe (give|take)
+[18:37:51] [Server thread/INFO]: /say <message>
+[18:37:51] [Server thread/INFO]: /schedule (function|clear)
+[18:37:51] [Server thread/INFO]: /scoreboard (objectives|players)
+[18:37:51] [Server thread/INFO]: /seed
+[18:37:51] [Server thread/INFO]: /setblock <pos> <block> [destroy|keep|replace]
+[18:37:51] [Server thread/INFO]: /spawnpoint [<targets>]
+[18:37:51] [Server thread/INFO]: /setworldspawn [<pos>]
+[18:37:51] [Server thread/INFO]: /spectate [<target>]
+[18:37:51] [Server thread/INFO]: /spreadplayers <center> <spreadDistance> <maxRange> (<respectTeams>|under)
+[18:37:51] [Server thread/INFO]: /stopsound <targets> [*|master|music|record|weather|block|hostile|neutral|player|ambient|voice]
+[18:37:51] [Server thread/INFO]: /summon <entity> [<pos>]
+[18:37:51] [Server thread/INFO]: /tag <targets> (add|remove|list)
+[18:37:51] [Server thread/INFO]: /team (list|add|remove|empty|join|leave|modify)
+[18:37:51] [Server thread/INFO]: /teammsg <message>
+[18:37:51] [Server thread/INFO]: /tm -> teammsg
+[18:37:51] [Server thread/INFO]: /teleport (<location>|<destination>|<targets>)
+[18:37:51] [Server thread/INFO]: /tp -> teleport
+[18:37:51] [Server thread/INFO]: /tellraw <targets> <message>
+[18:37:51] [Server thread/INFO]: /time (set|add|query)
+[18:37:51] [Server thread/INFO]: /title <targets> (clear|reset|title|subtitle|actionbar|times)
+[18:37:51] [Server thread/INFO]: /trigger <objective> [add|set]
+[18:37:51] [Server thread/INFO]: /weather (clear|rain|thunder)
+[18:37:51] [Server thread/INFO]: /worldborder (add|set|center|damage|get|warning)
+[18:37:51] [Server thread/INFO]: /jfr (start|stop)
+[18:37:51] [Server thread/INFO]: /ban-ip <target> [<reason>]
+[18:37:51] [Server thread/INFO]: /banlist [ips|players]
+[18:37:51] [Server thread/INFO]: /ban <targets> [<reason>]
+[18:37:51] [Server thread/INFO]: /deop <targets>
+[18:37:51] [Server thread/INFO]: /op <targets>
+[18:37:51] [Server thread/INFO]: /pardon <targets>
+[18:37:51] [Server thread/INFO]: /pardon-ip <target>
+[18:37:51] [Server thread/INFO]: /perf (start|stop)
+[18:37:51] [Server thread/INFO]: /save-all [flush]
+[18:37:51] [Server thread/INFO]: /save-off
+[18:37:51] [Server thread/INFO]: /save-on
+[18:37:51] [Server thread/INFO]: /setidletimeout <minutes>
+[18:37:51] [Server thread/INFO]: /stop
+[18:37:51] [Server thread/INFO]: /whitelist (on|off|list|add|remove|reload)
+[18:37:51] [Server thread/INFO]: /gravity (get|set|rotate|randomise)
+[18:46:45] [User Authenticator #1/INFO]: UUID of player Rylech21502 is a17b358c-69f1-4489-b020-73e25418b4f2
+[18:46:45] [Server thread/INFO]: Rylech21502[/192.168.1.76:65256] logged in with entity id 81 at (-255.5, 72.0, 189.5)
+[18:46:45] [Server thread/INFO]: Rylech21502 joined the game
+[18:50:11] [Server thread/INFO]: Incorrect argument for command
+[18:50:11] [Server thread/INFO]: ...avity set Ry east<--[HERE]
+[18:50:17] [Server thread/INFO]: Incorrect argument for command
+[18:50:17] [Server thread/INFO]: ...avity set Ry 1<--[HERE]
+[18:50:20] [Server thread/INFO]: Incorrect argument for command
+[18:50:20] [Server thread/INFO]: ...avity set Ry @east<--[HERE]
+[18:50:39] [Server thread/INFO]: Unknown selector type '@R'
+[18:50:39] [Server thread/INFO]: ...set east @Ry<--[HERE]
+[18:50:45] [Server thread/INFO]: Unknown selector type '@R'
+[18:50:45] [Server thread/INFO]: ...set east @Rylech21502<--[HERE]
+[18:50:51] [Server thread/INFO]: No player was found
+[18:50:55] [Server thread/INFO]: commands.gravity.set.other
+[18:51:55] [Server thread/INFO]: Rylech21502 fell from a high place
+[18:51:56] [Server thread/INFO]: Skipping update from removed player 'class_3222['Rylech21502'/81, l='ServerLevel[world]', x=-208.00, y=64.15, z=116.72, removed=KILLED]'
+[18:52:01] [Server thread/INFO]: commands.gravity.set.other
+[18:53:50] [Server thread/INFO]: Made Rylech21502 a server operator
+[18:53:57] [Server thread/INFO]: [Rylech21502: Set own game mode to Creative Mode]
+[18:54:15] [Server thread/INFO]: [Rylech21502: Set own game mode to Survival Mode]
+[18:56:20] [Server thread/INFO]: Rylech21502 has made the advancement [Stone Age]
+[18:56:25] [Server thread/INFO]: Rylech21502 has made the advancement [Getting an Upgrade]
+[19:01:09] [Server thread/INFO]: Rylech21502 has made the advancement [Acquire Hardware]
+[19:04:28] [Server thread/INFO]: Rylech21502 was shot by Skeleton
+[19:23:29] [Server thread/INFO]: Rylech21502 lost connection: Disconnected
+[19:23:29] [Server thread/INFO]: Rylech21502 left the game
+[19:24:02] [User Authenticator #2/INFO]: UUID of player Rylech21502 is a17b358c-69f1-4489-b020-73e25418b4f2
+[19:24:02] [Server thread/INFO]: Rylech21502[/100.96.157.97:62044] logged in with entity id 9214 at (-265.23490945913153, 81.0, 182.69999998807907)
+[19:24:02] [Server thread/INFO]: Rylech21502 joined the game
+[19:24:09] [Server thread/INFO]: Rylech21502 lost connection: Disconnected
+[19:24:09] [Server thread/INFO]: Rylech21502 left the game
+[19:24:11] [User Authenticator #3/INFO]: UUID of player Rylech21502 is a17b358c-69f1-4489-b020-73e25418b4f2
+[19:24:11] [Server thread/INFO]: Rylech21502[/100.96.157.97:62052] logged in with entity id 9242 at (-266.68615278644864, 83.0, 183.4080581329574)
+[19:24:11] [Server thread/INFO]: Rylech21502 joined the game
+[19:24:19] [Server thread/INFO]: [Rylech21502: Set own game mode to Creative Mode]
